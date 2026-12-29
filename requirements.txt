@@ -1,0 +1,6 @@
+# For GPU experiments install a CUDA-enabled PyTorch wheel first.
+numpy>=1.26,<3
+torch>=2.2
+psutil>=5.9
+# Required for analysis/scene_plot.py
+matplotlib>=3.8
